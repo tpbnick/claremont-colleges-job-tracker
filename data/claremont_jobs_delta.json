@@ -1,18 +1,38 @@
 {
-  "previous_scraped_at": "2026-11-30T13:10:35-08:00",
-  "current_scraped_at": "2026-12-01T07:45:36-08:00",
-  "new_count": 1,
-  "removed_count": 4,
+  "previous_scraped_at": "2026-12-01T07:45:36-08:00",
+  "current_scraped_at": "2026-12-02T05:46:39-08:00",
+  "new_count": 3,
+  "removed_count": 2,
   "new_jobs": [
     {
-      "title": "Group Fitness Instructor",
-      "url": "https://theclaremontcolleges.wd1.myworkdayjobs.com/en-US/SCR_Career_Staff/job/Scripps-College---Claremont-CA/Group-Fitness-Instructor_REQ-8574",
-      "site_id": "SCR_Career_Staff",
-      "site": "Scripps College",
-      "location": "Scripps College - Claremont, CA",
+      "title": "Head of Cataloging and Metadata",
+      "url": "https://theclaremontcolleges.wd1.myworkdayjobs.com/en-US/TCCS_Careers/job/Claremont/Head-of-Cataloging-and-Metadata_REQ-8586",
+      "site_id": "TCCS_Careers",
+      "site": "The Claremont Colleges Services",
+      "location": "Claremont",
+      "time_type": "Full time",
+      "posted_on": "Posted Yesterday",
+      "first_seen": "2026-12-02T05:46:39-08:00"
+    },
+    {
+      "title": "Technician I",
+      "url": "https://theclaremontcolleges.wd1.myworkdayjobs.com/en-US/POM_Careers/job/Claremont/Technician-I_REQ-8594",
+      "site_id": "POM_Careers",
+      "site": "Pomona College",
+      "location": "Claremont",
       "time_type": "Part time",
       "posted_on": "Posted Yesterday",
-      "first_seen": "2026-12-01T07:45:36-08:00"
+      "first_seen": "2026-12-02T05:46:39-08:00"
+    },
+    {
+      "title": "Dining Services Supervisor",
+      "url": "https://theclaremontcolleges.wd1.myworkdayjobs.com/en-US/HMC_Careers/job/Hoch-Shanahan-Dining-Commons/Dining-Services-Supervisor_REQ-8591-1",
+      "site_id": "HMC_Careers",
+      "site": "Harvey Mudd College",
+      "location": "Hoch-Shanahan Dining Commons",
+      "time_type": "Full time",
+      "posted_on": "Posted Yesterday",
+      "first_seen": "2026-12-02T05:46:39-08:00"
     }
   ]
 }
