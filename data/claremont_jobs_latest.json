@@ -1,6 +1,6 @@
 {
-  "scraped_at": "2026-12-03T10:01:01-08:00",
-  "total": 115,
+  "scraped_at": "2026-12-04T05:22:33-08:00",
+  "total": 120,
   "jobs": [
     {
       "title": "Head of Cataloging and Metadata",
@@ -9,7 +9,7 @@
       "site": "The Claremont Colleges Services",
       "location": "Claremont",
       "time_type": "Full time",
-      "posted_on": "Posted 2 Days Ago",
+      "posted_on": "Posted 3 Days Ago",
       "first_seen": "2026-12-02T05:46:39-08:00"
     },
     {
@@ -19,7 +19,7 @@
       "site": "The Claremont Colleges Services",
       "location": "Claremont",
       "time_type": "Full time",
-      "posted_on": "Posted 8 Days Ago",
+      "posted_on": "Posted 9 Days Ago",
       "first_seen": "2026-11-25T23:58:43-08:00"
     },
     {
@@ -29,7 +29,7 @@
       "site": "The Claremont Colleges Services",
       "location": "Claremont",
       "time_type": "Full time",
-      "posted_on": "Posted 10 Days Ago"
+      "posted_on": "Posted 11 Days Ago"
     },
     {
       "title": "Locksmith",
@@ -38,7 +38,7 @@
       "site": "The Claremont Colleges Services",
       "location": "Claremont",
       "time_type": "Full time",
-      "posted_on": "Posted 14 Days Ago"
+      "posted_on": "Posted 15 Days Ago"
     },
     {
       "title": "Psychiatric Mental Health Nurse Practitioner",
@@ -47,7 +47,7 @@
       "site": "The Claremont Colleges Services",
       "location": "Claremont",
       "time_type": "Full time",
-      "posted_on": "Posted 17 Days Ago"
+      "posted_on": "Posted 18 Days Ago"
     },
     {
       "title": "Temporary User Services Assistant",
@@ -56,7 +56,7 @@
       "site": "The Claremont Colleges Services",
       "location": "Claremont",
       "time_type": "Full time",
-      "posted_on": "Posted 20 Days Ago"
+      "posted_on": "Posted 21 Days Ago"
     },
     {
       "title": "Campus Safety Officer",
@@ -73,8 +73,8 @@
       "site_id": "TCCS_Careers",
       "site": "The Claremont Colleges Services",
       "location": "Claremont",
-      "time_type": "",
-      "posted_on": ""
+      "time_type": "Part time",
+      "posted_on": "Posted 30+ Days Ago"
     },
     {
       "title": "Digital Production Associate",
@@ -82,8 +82,8 @@
       "site_id": "TCCS_Careers",
       "site": "The Claremont Colleges Services",
       "location": "Claremont",
-      "time_type": "",
-      "posted_on": ""
+      "time_type": "Full time",
+      "posted_on": "Posted 30+ Days Ago"
     },
     {
       "title": "Low Voltage Supervisor",
@@ -91,8 +91,8 @@
       "site_id": "TCCS_Careers",
       "site": "The Claremont Colleges Services",
       "location": "Claremont",
-      "time_type": "",
-      "posted_on": ""
+      "time_type": "Full time",
+      "posted_on": "Posted 30+ Days Ago"
     },
     {
       "title": "Commercial HVAC Service Technician",
@@ -100,8 +100,8 @@
       "site_id": "TCCS_Careers",
       "site": "The Claremont Colleges Services",
       "location": "Claremont",
-      "time_type": "",
-      "posted_on": ""
+      "time_type": "Full time",
+      "posted_on": "Posted 30+ Days Ago"
     },
     {
       "title": "Journeyman Electrician",
@@ -109,11 +109,31 @@
       "site_id": "TCCS_Careers",
       "site": "The Claremont Colleges Services",
       "location": "Claremont",
-      "time_type": "",
-      "posted_on": ""
+      "time_type": "Full time",
+      "posted_on": "Posted 30+ Days Ago"
     },
     {
-      "title": "Technician I",
+      "title": "Technician 3",
+      "url": "https://theclaremontcolleges.wd1.myworkdayjobs.com/en-US/POM_Careers/job/Claremont/Technician-3_REQ-8598-1",
+      "site_id": "POM_Careers",
+      "site": "Pomona College",
+      "location": "Claremont",
+      "time_type": "Part time",
+      "posted_on": "Posted Yesterday",
+      "first_seen": "2026-12-04T05:22:33-08:00"
+    },
+    {
+      "title": "Technician 2",
+      "url": "https://theclaremontcolleges.wd1.myworkdayjobs.com/en-US/POM_Careers/job/Claremont/Technician-2_REQ-8597",
+      "site_id": "POM_Careers",
+      "site": "Pomona College",
+      "location": "Claremont",
+      "time_type": "Part time",
+      "posted_on": "Posted Yesterday",
+      "first_seen": "2026-12-04T05:22:33-08:00"
+    },
+    {
+      "title": "Technician 1",
       "url": "https://theclaremontcolleges.wd1.myworkdayjobs.com/en-US/POM_Careers/job/Claremont/Technician-I_REQ-8594",
       "site_id": "POM_Careers",
       "site": "Pomona College",
@@ -123,13 +143,33 @@
       "first_seen": "2026-12-02T05:46:39-08:00"
     },
     {
+      "title": "Assistant Vice President, Advancement Services",
+      "url": "https://theclaremontcolleges.wd1.myworkdayjobs.com/en-US/POM_Careers/job/Claremont/Assistant-Vice-President--Advancement-Services_REQ-8599",
+      "site_id": "POM_Careers",
+      "site": "Pomona College",
+      "location": "Claremont",
+      "time_type": "Full time",
+      "posted_on": "Posted 2 Days Ago",
+      "first_seen": "2026-12-04T05:22:33-08:00"
+    },
+    {
+      "title": "Academic Services Coordinator (Temporary)",
+      "url": "https://theclaremontcolleges.wd1.myworkdayjobs.com/en-US/POM_Careers/job/Claremont/Academic-Services-Coordinator--Temporary-_REQ-8596",
+      "site_id": "POM_Careers",
+      "site": "Pomona College",
+      "location": "Claremont",
+      "time_type": "Full time",
+      "posted_on": "Posted 2 Days Ago",
+      "first_seen": "2026-12-04T05:22:33-08:00"
+    },
+    {
       "title": "Pomona Plan Officer",
       "url": "https://theclaremontcolleges.wd1.myworkdayjobs.com/en-US/POM_Careers/job/Claremont/Pomona-Plan-Officer_REQ-8587",
       "site_id": "POM_Careers",
       "site": "Pomona College",
       "location": "Claremont",
       "time_type": "Full time",
-      "posted_on": "Posted 7 Days Ago",
+      "posted_on": "Posted 9 Days Ago",
       "first_seen": "2026-11-25T23:58:43-08:00"
     },
     {
@@ -139,7 +179,7 @@
       "site": "Pomona College",
       "location": "Claremont",
       "time_type": "Full time",
-      "posted_on": "Posted 7 Days Ago",
+      "posted_on": "Posted 9 Days Ago",
       "first_seen": "2026-11-25T23:58:43-08:00"
     },
     {
@@ -149,7 +189,7 @@
       "site": "Pomona College",
       "location": "Claremont",
       "time_type": "Full time",
-      "posted_on": "Posted 9 Days Ago",
+      "posted_on": "Posted 11 Days Ago",
       "first_seen": "2026-11-24T01:39:07-08:00"
     },
     {
@@ -159,7 +199,7 @@
       "site": "Pomona College",
       "location": "Claremont",
       "time_type": "Full time",
-      "posted_on": "Posted 12 Days Ago"
+      "posted_on": "Posted 14 Days Ago"
     },
     {
       "title": "Digital Gift Officer",
@@ -168,7 +208,7 @@
       "site": "Pomona College",
       "location": "Claremont",
       "time_type": "Full time",
-      "posted_on": "Posted 23 Days Ago"
+      "posted_on": "Posted 25 Days Ago"
     },
     {
       "title": "Family Giving Officer",
@@ -177,7 +217,7 @@
       "site": "Pomona College",
       "location": "Claremont",
       "time_type": "Full time",
-      "posted_on": "Posted 23 Days Ago"
+      "posted_on": "Posted 25 Days Ago"
     },
     {
       "title": "Major Gifts Officer,\u00a0Family\u00a0Giving",
@@ -186,7 +226,7 @@
       "site": "Pomona College",
       "location": "Claremont",
       "time_type": "Full time",
-      "posted_on": "Posted 23 Days Ago"
+      "posted_on": "Posted 25 Days Ago"
     },
     {
       "title": "Interim Head Men\u2019s and Women\u2019s Golf Coach",
@@ -195,7 +235,7 @@
       "site": "Pomona College",
       "location": "Claremont",
       "time_type": "Full time",
-      "posted_on": "Posted 23 Days Ago"
+      "posted_on": "Posted 25 Days Ago"
     },
     {
       "title": "Chef Manager",
@@ -204,7 +244,7 @@
       "site": "Pomona College",
       "location": "Frank Dining Hall - LC00014",
       "time_type": "Full time",
-      "posted_on": "Posted 26 Days Ago"
+      "posted_on": "Posted 28 Days Ago"
     },
     {
       "title": "Assistant Coach, Men's Tennis",
@@ -213,7 +253,7 @@
       "site": "Pomona College",
       "location": "Claremont",
       "time_type": "Part time",
-      "posted_on": "Posted 28 Days Ago"
+      "posted_on": "Posted 30 Days Ago"
     },
     {
       "title": "Director of Dining",
@@ -303,7 +343,7 @@
       "site": "Claremont Graduate University",
       "location": "Harper Hall - LC20601",
       "time_type": "Full time",
-      "posted_on": "Posted 10 Days Ago",
+      "posted_on": "Posted 11 Days Ago",
       "first_seen": "2026-11-23T11:18:42-08:00"
     },
     {
@@ -343,13 +383,23 @@
       "posted_on": "Posted 30+ Days Ago"
     },
     {
+      "title": "Student Accounts Assistant",
+      "url": "https://theclaremontcolleges.wd1.myworkdayjobs.com/en-US/SCR_Career_Staff/job/Scripps-College---Claremont-CA/Student-Accounts-Assistant_REQ-8585",
+      "site_id": "SCR_Career_Staff",
+      "site": "Scripps College",
+      "location": "Scripps College - Claremont, CA",
+      "time_type": "Full time",
+      "posted_on": "Posted Yesterday",
+      "first_seen": "2026-12-04T05:22:33-08:00"
+    },
+    {
       "title": "Group Fitness Instructor",
       "url": "https://theclaremontcolleges.wd1.myworkdayjobs.com/en-US/SCR_Career_Staff/job/Scripps-College---Claremont-CA/Group-Fitness-Instructor_REQ-8574",
       "site_id": "SCR_Career_Staff",
       "site": "Scripps College",
       "location": "Scripps College - Claremont, CA",
       "time_type": "Part time",
-      "posted_on": "Posted 3 Days Ago",
+      "posted_on": "Posted 4 Days Ago",
       "first_seen": "2026-12-01T07:45:36-08:00"
     },
     {
@@ -359,7 +409,7 @@
       "site": "Scripps College",
       "location": "Scripps College - Claremont, CA",
       "time_type": "Full time",
-      "posted_on": "Posted 9 Days Ago",
+      "posted_on": "Posted 10 Days Ago",
       "first_seen": "2026-11-24T16:33:28-08:00"
     },
     {
@@ -369,7 +419,7 @@
       "site": "Scripps College",
       "location": "Scripps College - Claremont, CA",
       "time_type": "Full time",
-      "posted_on": "Posted 9 Days Ago",
+      "posted_on": "Posted 10 Days Ago",
       "first_seen": "2026-11-24T16:33:28-08:00"
     },
     {
@@ -379,7 +429,7 @@
       "site": "Scripps College",
       "location": "Scripps College - Claremont, CA",
       "time_type": "Full time",
-      "posted_on": "Posted 9 Days Ago",
+      "posted_on": "Posted 10 Days Ago",
       "first_seen": "2026-11-24T16:33:28-08:00"
     },
     {
@@ -389,7 +439,7 @@
       "site": "Scripps College",
       "location": "Scripps College - Claremont, CA",
       "time_type": "Full time",
-      "posted_on": "Posted 13 Days Ago"
+      "posted_on": "Posted 14 Days Ago"
     },
     {
       "title": "Interim Assistant Director of Academic Resource Services",
@@ -398,7 +448,7 @@
       "site": "Scripps College",
       "location": "Scripps College - Claremont, CA",
       "time_type": "Part time",
-      "posted_on": "Posted 17 Days Ago"
+      "posted_on": "Posted 18 Days Ago"
     },
     {
       "title": "Catering Staff",
@@ -407,7 +457,7 @@
       "site": "Scripps College",
       "location": "Scripps College - Claremont, CA",
       "time_type": "Full time",
-      "posted_on": "Posted 17 Days Ago"
+      "posted_on": "Posted 18 Days Ago"
     },
     {
       "title": "Director-Gift Planning",
@@ -416,7 +466,7 @@
       "site": "Scripps College",
       "location": "Scripps College - Claremont, CA",
       "time_type": "Full time",
-      "posted_on": "Posted 21 Days Ago"
+      "posted_on": "Posted 22 Days Ago"
     },
     {
       "title": "Floor Technician/Building Attendant I",
@@ -425,7 +475,7 @@
       "site": "Scripps College",
       "location": "Scripps College - Claremont, CA",
       "time_type": "Full time",
-      "posted_on": "Posted 24 Days Ago"
+      "posted_on": "Posted 25 Days Ago"
     },
     {
       "title": "Line Cook",
@@ -434,7 +484,7 @@
       "site": "Scripps College",
       "location": "Scripps College - Claremont, CA",
       "time_type": "Full time",
-      "posted_on": "Posted 24 Days Ago"
+      "posted_on": "Posted 25 Days Ago"
     },
     {
       "title": "Line Cook",
@@ -443,7 +493,7 @@
       "site": "Scripps College",
       "location": "Scripps College - Claremont, CA",
       "time_type": "Full time",
-      "posted_on": "Posted 24 Days Ago"
+      "posted_on": "Posted 25 Days Ago"
     },
     {
       "title": "Line Cook",
@@ -452,7 +502,7 @@
       "site": "Scripps College",
       "location": "Scripps College - Claremont, CA",
       "time_type": "Full time",
-      "posted_on": "Posted 24 Days Ago"
+      "posted_on": "Posted 25 Days Ago"
     },
     {
       "title": "Associate Director, Financial Planning and Analysis",
@@ -461,7 +511,7 @@
       "site": "Claremont McKenna College",
       "location": "Claremont",
       "time_type": "Full time",
-      "posted_on": "Posted 15 Days Ago"
+      "posted_on": "Posted 16 Days Ago"
     },
     {
       "title": "Administrative Assistant",
@@ -491,22 +541,13 @@
       "posted_on": "Posted 30+ Days Ago"
     },
     {
-      "title": "Associate Vice President for Construction Management and Capital Projects",
-      "url": "https://theclaremontcolleges.wd1.myworkdayjobs.com/en-US/CMC_Staff/job/Claremont/Associate-Vice-President-for-Construction-Management-and-Capital-Projects_REQ-8221-1",
-      "site_id": "CMC_Staff",
-      "site": "Claremont McKenna College",
-      "location": "Claremont",
-      "time_type": "Full time",
-      "posted_on": "Posted 30+ Days Ago"
-    },
-    {
       "title": "Dining Services Supervisor",
       "url": "https://theclaremontcolleges.wd1.myworkdayjobs.com/en-US/HMC_Careers/job/Hoch-Shanahan-Dining-Commons/Dining-Services-Supervisor_REQ-8591-1",
       "site_id": "HMC_Careers",
       "site": "Harvey Mudd College",
       "location": "Hoch-Shanahan Dining Commons",
-      "time_type": "",
-      "posted_on": "Posted 2 Days Ago",
+      "time_type": "Full time",
+      "posted_on": "Posted 3 Days Ago",
       "first_seen": "2026-12-02T05:46:39-08:00"
     },
     {
@@ -515,8 +556,8 @@
       "site_id": "HMC_Careers",
       "site": "Harvey Mudd College",
       "location": "Hoch-Shanahan Dining Commons",
-      "time_type": "",
-      "posted_on": "Posted 20 Days Ago"
+      "time_type": "Full time",
+      "posted_on": "Posted 21 Days Ago"
     },
     {
       "title": "Dining Services Utility Attendant",
@@ -524,8 +565,8 @@
       "site_id": "HMC_Careers",
       "site": "Harvey Mudd College",
       "location": "Claremont",
-      "time_type": "",
-      "posted_on": "Posted 20 Days Ago"
+      "time_type": "Full time",
+      "posted_on": "Posted 21 Days Ago"
     },
     {
       "title": "Engineering Program Coordinator",
@@ -533,8 +574,8 @@
       "site_id": "HMC_Careers",
       "site": "Harvey Mudd College",
       "location": "Parsons Hall",
-      "time_type": "",
-      "posted_on": "Posted 23 Days Ago"
+      "time_type": "Full time",
+      "posted_on": "Posted 24 Days Ago"
     },
     {
       "title": "Graduate Assistant in the Office of Study Abroad",
@@ -542,7 +583,7 @@
       "site_id": "HMC_Careers",
       "site": "Harvey Mudd College",
       "location": "Platt Campus Center",
-      "time_type": "",
+      "time_type": "Part time",
       "posted_on": "Posted 30+ Days Ago"
     },
     {
@@ -551,7 +592,7 @@
       "site_id": "HMC_Careers",
       "site": "Harvey Mudd College",
       "location": "Shanahan Center",
-      "time_type": "",
+      "time_type": "Part time",
       "posted_on": "Posted 30+ Days Ago"
     },
     {
@@ -560,7 +601,7 @@
       "site_id": "HMC_Careers",
       "site": "Harvey Mudd College",
       "location": "Kingston Hall",
-      "time_type": "",
+      "time_type": "Full time",
       "posted_on": "Posted 30+ Days Ago"
     },
     {
@@ -569,7 +610,7 @@
       "site_id": "HMC_Careers",
       "site": "Harvey Mudd College",
       "location": "Kingston Hall",
-      "time_type": "",
+      "time_type": "Full time",
       "posted_on": "Posted 30+ Days Ago"
     },
     {
@@ -578,7 +619,7 @@
       "site_id": "HMC_Careers",
       "site": "Harvey Mudd College",
       "location": "Shanahan Center",
-      "time_type": "",
+      "time_type": "Full time",
       "posted_on": "Posted 30+ Days Ago"
     },
     {
@@ -587,7 +628,7 @@
       "site_id": "HMC_Careers",
       "site": "Harvey Mudd College",
       "location": "Sprague Center",
-      "time_type": "",
+      "time_type": "Full time",
       "posted_on": "Posted 30+ Days Ago"
     },
     {
@@ -596,7 +637,7 @@
       "site_id": "HMC_Careers",
       "site": "Harvey Mudd College",
       "location": "Hoch-Shanahan Dining Commons",
-      "time_type": "",
+      "time_type": "Full time",
       "posted_on": "Posted 30+ Days Ago"
     },
     {
@@ -605,7 +646,7 @@
       "site_id": "HMC_Careers",
       "site": "Harvey Mudd College",
       "location": "Hoch-Shanahan Dining Commons",
-      "time_type": "",
+      "time_type": "Part time",
       "posted_on": "Posted 30+ Days Ago"
     },
     {
@@ -614,8 +655,18 @@
       "site_id": "HMC_Careers",
       "site": "Harvey Mudd College",
       "location": "Platt Campus Center",
-      "time_type": "",
+      "time_type": "Part time",
       "posted_on": "Posted 30+ Days Ago"
+    },
+    {
+      "title": "Residence Director",
+      "url": "https://theclaremontcolleges.wd1.myworkdayjobs.com/en-US/PIT_Staff/job/Pitzer-Hall/Residence-Director_REQ-8600",
+      "site_id": "PIT_Staff",
+      "site": "Pitzer College",
+      "location": "Pitzer Hall",
+      "time_type": "Full time",
+      "posted_on": "Posted Yesterday",
+      "first_seen": "2026-12-04T05:22:33-08:00"
     },
     {
       "title": "Maintenance Technician II",
@@ -624,7 +675,7 @@
       "site": "Pitzer College",
       "location": "McConnell Center",
       "time_type": "Full time",
-      "posted_on": "Posted 9 Days Ago"
+      "posted_on": "Posted 10 Days Ago"
     },
     {
       "title": "Sous Chef",
@@ -633,7 +684,7 @@
       "site": "Pitzer College",
       "location": "McConnell Center-Dining Hall",
       "time_type": "Full time",
-      "posted_on": "Posted 20 Days Ago"
+      "posted_on": "Posted 21 Days Ago"
     },
     {
       "title": "Communications and Marketing Project Coordinator",
@@ -642,7 +693,7 @@
       "site": "Pitzer College",
       "location": "Broad Center",
       "time_type": "Full time",
-      "posted_on": "Posted 22 Days Ago"
+      "posted_on": "Posted 23 Days Ago"
     },
     {
       "title": "Director of Facilities",
@@ -678,7 +729,7 @@
       "site": "Keck Graduate Institute",
       "location": "555 Arrow Building - LC73000",
       "time_type": "Full time",
-      "posted_on": "Posted 14 Days Ago"
+      "posted_on": "Posted 15 Days Ago"
     },
     {
       "title": "Assistant Dean of Pharmacy Faculty Affairs and Faculty Member (Assistant/Associate/Full Professor), School of Pharmacy",
@@ -687,7 +738,7 @@
       "site": "Keck Graduate Institute",
       "location": "215 York Building - LC72000",
       "time_type": "Full time",
-      "posted_on": "Posted 23 Days Ago"
+      "posted_on": "Posted 24 Days Ago"
     },
     {
       "title": "Vice President of Advancement",

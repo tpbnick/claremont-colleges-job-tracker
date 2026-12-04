@@ -1,7 +1,68 @@
 {
-  "previous_scraped_at": "2026-12-02T05:46:39-08:00",
-  "current_scraped_at": "2026-12-03T10:01:01-08:00",
-  "new_count": 0,
+  "previous_scraped_at": "2026-12-03T10:01:01-08:00",
+  "current_scraped_at": "2026-12-04T05:22:33-08:00",
+  "new_count": 6,
   "removed_count": 1,
-  "new_jobs": []
+  "new_jobs": [
+    {
+      "title": "Technician 3",
+      "url": "https://theclaremontcolleges.wd1.myworkdayjobs.com/en-US/POM_Careers/job/Claremont/Technician-3_REQ-8598-1",
+      "site_id": "POM_Careers",
+      "site": "Pomona College",
+      "location": "Claremont",
+      "time_type": "Part time",
+      "posted_on": "Posted Yesterday",
+      "first_seen": "2026-12-04T05:22:33-08:00"
+    },
+    {
+      "title": "Technician 2",
+      "url": "https://theclaremontcolleges.wd1.myworkdayjobs.com/en-US/POM_Careers/job/Claremont/Technician-2_REQ-8597",
+      "site_id": "POM_Careers",
+      "site": "Pomona College",
+      "location": "Claremont",
+      "time_type": "Part time",
+      "posted_on": "Posted Yesterday",
+      "first_seen": "2026-12-04T05:22:33-08:00"
+    },
+    {
+      "title": "Assistant Vice President, Advancement Services",
+      "url": "https://theclaremontcolleges.wd1.myworkdayjobs.com/en-US/POM_Careers/job/Claremont/Assistant-Vice-President--Advancement-Services_REQ-8599",
+      "site_id": "POM_Careers",
+      "site": "Pomona College",
+      "location": "Claremont",
+      "time_type": "Full time",
+      "posted_on": "Posted 2 Days Ago",
+      "first_seen": "2026-12-04T05:22:33-08:00"
+    },
+    {
+      "title": "Academic Services Coordinator (Temporary)",
+      "url": "https://theclaremontcolleges.wd1.myworkdayjobs.com/en-US/POM_Careers/job/Claremont/Academic-Services-Coordinator--Temporary-_REQ-8596",
+      "site_id": "POM_Careers",
+      "site": "Pomona College",
+      "location": "Claremont",
+      "time_type": "Full time",
+      "posted_on": "Posted 2 Days Ago",
+      "first_seen": "2026-12-04T05:22:33-08:00"
+    },
+    {
+      "title": "Student Accounts Assistant",
+      "url": "https://theclaremontcolleges.wd1.myworkdayjobs.com/en-US/SCR_Career_Staff/job/Scripps-College---Claremont-CA/Student-Accounts-Assistant_REQ-8585",
+      "site_id": "SCR_Career_Staff",
+      "site": "Scripps College",
+      "location": "Scripps College - Claremont, CA",
+      "time_type": "Full time",
+      "posted_on": "Posted Yesterday",
+      "first_seen": "2026-12-04T05:22:33-08:00"
+    },
+    {
+      "title": "Residence Director",
+      "url": "https://theclaremontcolleges.wd1.myworkdayjobs.com/en-US/PIT_Staff/job/Pitzer-Hall/Residence-Director_REQ-8600",
+      "site_id": "PIT_Staff",
+      "site": "Pitzer College",
+      "location": "Pitzer Hall",
+      "time_type": "Full time",
+      "posted_on": "Posted Yesterday",
+      "first_seen": "2026-12-04T05:22:33-08:00"
+    }
+  ]
 }
