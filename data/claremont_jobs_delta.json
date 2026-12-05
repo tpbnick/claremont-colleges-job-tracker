@@ -1,38 +1,7 @@
 {
-  "previous_scraped_at": "2026-12-04T05:22:33-08:00",
-  "current_scraped_at": "2026-12-04T15:07:17-08:00",
-  "new_count": 3,
+  "previous_scraped_at": "2026-12-04T15:07:17-08:00",
+  "current_scraped_at": "2026-12-05T09:00:57-08:00",
+  "new_count": 0,
   "removed_count": 0,
-  "new_jobs": [
-    {
-      "title": "Catering Captain Lead",
-      "url": "https://theclaremontcolleges.wd1.myworkdayjobs.com/en-US/HMC_Careers/job/Hoch-Shanahan-Dining-Commons/Catering-Captain-Lead_REQ-8593",
-      "site_id": "HMC_Careers",
-      "site": "Harvey Mudd College",
-      "location": "Hoch-Shanahan Dining Commons",
-      "time_type": "Full time",
-      "posted_on": "Posted Today",
-      "first_seen": "2026-12-04T15:07:17-08:00"
-    },
-    {
-      "title": "Catering Production Lead",
-      "url": "https://theclaremontcolleges.wd1.myworkdayjobs.com/en-US/HMC_Careers/job/Hoch-Shanahan-Dining-Commons/Catering-Production-Lead_REQ-8592",
-      "site_id": "HMC_Careers",
-      "site": "Harvey Mudd College",
-      "location": "Hoch-Shanahan Dining Commons",
-      "time_type": "Full time",
-      "posted_on": "Posted Today",
-      "first_seen": "2026-12-04T15:07:17-08:00"
-    },
-    {
-      "title": "Utility Dishroom Attendant",
-      "url": "https://theclaremontcolleges.wd1.myworkdayjobs.com/en-US/HMC_Careers/job/Claremont/Utility-Dishroom-Attendant_REQ-8589",
-      "site_id": "HMC_Careers",
-      "site": "Harvey Mudd College",
-      "location": "Claremont",
-      "time_type": "Full time",
-      "posted_on": "Posted Today",
-      "first_seen": "2026-12-04T15:07:17-08:00"
-    }
-  ]
+  "new_jobs": []
 }
