@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-05T09:00:57-08:00",
+  "scraped_at": "2026-12-05T23:08:11-08:00",
   "total": 123,
   "jobs": [
     {
@@ -37,8 +37,8 @@
       "site_id": "TCCS_Careers",
       "site": "The Claremont Colleges Services",
       "location": "Claremont",
-      "time_type": "Full time",
-      "posted_on": "Posted 16 Days Ago"
+      "time_type": "",
+      "posted_on": ""
     },
     {
       "title": "Psychiatric Mental Health Nurse Practitioner",
@@ -46,8 +46,8 @@
       "site_id": "TCCS_Careers",
       "site": "The Claremont Colleges Services",
       "location": "Claremont",
-      "time_type": "Full time",
-      "posted_on": "Posted 19 Days Ago"
+      "time_type": "",
+      "posted_on": ""
     },
     {
       "title": "Temporary User Services Assistant",
@@ -55,8 +55,8 @@
       "site_id": "TCCS_Careers",
       "site": "The Claremont Colleges Services",
       "location": "Claremont",
-      "time_type": "Full time",
-      "posted_on": "Posted 22 Days Ago"
+      "time_type": "",
+      "posted_on": ""
     },
     {
       "title": "Campus Safety Officer",
@@ -64,8 +64,8 @@
       "site_id": "TCCS_Careers",
       "site": "The Claremont Colleges Services",
       "location": "Claremont",
-      "time_type": "Full time",
-      "posted_on": "Posted 30+ Days Ago"
+      "time_type": "",
+      "posted_on": ""
     },
     {
       "title": "Part Time East Asian Languages Project Cataloger",
@@ -73,8 +73,8 @@
       "site_id": "TCCS_Careers",
       "site": "The Claremont Colleges Services",
       "location": "Claremont",
-      "time_type": "Part time",
-      "posted_on": "Posted 30+ Days Ago"
+      "time_type": "",
+      "posted_on": ""
     },
     {
       "title": "Digital Production Associate",
@@ -82,8 +82,8 @@
       "site_id": "TCCS_Careers",
       "site": "The Claremont Colleges Services",
       "location": "Claremont",
-      "time_type": "Full time",
-      "posted_on": "Posted 30+ Days Ago"
+      "time_type": "",
+      "posted_on": ""
     },
     {
       "title": "Low Voltage Supervisor",
@@ -91,8 +91,8 @@
       "site_id": "TCCS_Careers",
       "site": "The Claremont Colleges Services",
       "location": "Claremont",
-      "time_type": "Full time",
-      "posted_on": "Posted 30+ Days Ago"
+      "time_type": "",
+      "posted_on": ""
     },
     {
       "title": "Commercial HVAC Service Technician",
@@ -100,8 +100,8 @@
       "site_id": "TCCS_Careers",
       "site": "The Claremont Colleges Services",
       "location": "Claremont",
-      "time_type": "Full time",
-      "posted_on": "Posted 30+ Days Ago"
+      "time_type": "",
+      "posted_on": ""
     },
     {
       "title": "Journeyman Electrician",
@@ -109,8 +109,8 @@
       "site_id": "TCCS_Careers",
       "site": "The Claremont Colleges Services",
       "location": "Claremont",
-      "time_type": "Full time",
-      "posted_on": "Posted 30+ Days Ago"
+      "time_type": "",
+      "posted_on": ""
     },
     {
       "title": "Chef Manager",
@@ -586,7 +586,7 @@
       "site_id": "HMC_Careers",
       "site": "Harvey Mudd College",
       "location": "Hoch-Shanahan Dining Commons",
-      "time_type": "",
+      "time_type": "Full time",
       "posted_on": "Posted 22 Days Ago"
     },
     {
@@ -595,7 +595,7 @@
       "site_id": "HMC_Careers",
       "site": "Harvey Mudd College",
       "location": "Claremont",
-      "time_type": "",
+      "time_type": "Full time",
       "posted_on": "Posted 22 Days Ago"
     },
     {
@@ -604,7 +604,7 @@
       "site_id": "HMC_Careers",
       "site": "Harvey Mudd College",
       "location": "Parsons Hall",
-      "time_type": "",
+      "time_type": "Full time",
       "posted_on": "Posted 25 Days Ago"
     },
     {
@@ -613,7 +613,7 @@
       "site_id": "HMC_Careers",
       "site": "Harvey Mudd College",
       "location": "Platt Campus Center",
-      "time_type": "",
+      "time_type": "Part time",
       "posted_on": "Posted 30+ Days Ago"
     },
     {
@@ -622,7 +622,7 @@
       "site_id": "HMC_Careers",
       "site": "Harvey Mudd College",
       "location": "Shanahan Center",
-      "time_type": "",
+      "time_type": "Part time",
       "posted_on": "Posted 30+ Days Ago"
     },
     {
@@ -631,7 +631,7 @@
       "site_id": "HMC_Careers",
       "site": "Harvey Mudd College",
       "location": "Kingston Hall",
-      "time_type": "",
+      "time_type": "Full time",
       "posted_on": "Posted 30+ Days Ago"
     },
     {
@@ -640,7 +640,7 @@
       "site_id": "HMC_Careers",
       "site": "Harvey Mudd College",
       "location": "Kingston Hall",
-      "time_type": "",
+      "time_type": "Full time",
       "posted_on": "Posted 30+ Days Ago"
     },
     {
@@ -649,7 +649,7 @@
       "site_id": "HMC_Careers",
       "site": "Harvey Mudd College",
       "location": "Shanahan Center",
-      "time_type": "",
+      "time_type": "Full time",
       "posted_on": "Posted 30+ Days Ago"
     },
     {
@@ -667,7 +667,7 @@
       "site_id": "HMC_Careers",
       "site": "Harvey Mudd College",
       "location": "Hoch-Shanahan Dining Commons",
-      "time_type": "",
+      "time_type": "Full time",
       "posted_on": "Posted 30+ Days Ago"
     },
     {
@@ -685,7 +685,7 @@
       "site_id": "HMC_Careers",
       "site": "Harvey Mudd College",
       "location": "Platt Campus Center",
-      "time_type": "",
+      "time_type": "Part time",
       "posted_on": "Posted 30+ Days Ago"
     },
     {
