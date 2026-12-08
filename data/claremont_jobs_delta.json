@@ -1,18 +1,7 @@
 {
-  "previous_scraped_at": "2026-12-06T23:45:02-08:00",
-  "current_scraped_at": "2026-12-07T13:42:11-08:00",
-  "new_count": 1,
-  "removed_count": 0,
-  "new_jobs": [
-    {
-      "title": "Dance Accompanist",
-      "url": "https://theclaremontcolleges.wd1.myworkdayjobs.com/en-US/SCR_Career_Staff/job/Vita-Nova-Hall/Dance-Accompanist_REQ-8604",
-      "site_id": "SCR_Career_Staff",
-      "site": "Scripps College",
-      "location": "Vita Nova Hall",
-      "time_type": "Part time",
-      "posted_on": "Posted Today",
-      "first_seen": "2026-12-07T13:42:11-08:00"
-    }
-  ]
+  "previous_scraped_at": "2026-12-07T13:42:11-08:00",
+  "current_scraped_at": "2026-12-08T02:44:50-08:00",
+  "new_count": 0,
+  "removed_count": 1,
+  "new_jobs": []
 }
