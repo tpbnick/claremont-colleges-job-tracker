@@ -1,7 +1,28 @@
 {
-  "previous_scraped_at": "2026-12-08T02:44:50-08:00",
-  "current_scraped_at": "2026-12-08T17:46:24-08:00",
-  "new_count": 0,
+  "previous_scraped_at": "2026-12-08T17:46:24-08:00",
+  "current_scraped_at": "2026-12-09T15:20:45-08:00",
+  "new_count": 2,
   "removed_count": 1,
-  "new_jobs": []
+  "new_jobs": [
+    {
+      "title": "Director of Development, Arts",
+      "url": "https://theclaremontcolleges.wd1.myworkdayjobs.com/en-US/POM_Careers/job/Claremont/Director-of-Development--Arts_REQ-8607",
+      "site_id": "POM_Careers",
+      "site": "Pomona College",
+      "location": "Claremont",
+      "time_type": "Full time",
+      "posted_on": "Posted Today",
+      "first_seen": "2026-12-09T15:20:45-08:00"
+    },
+    {
+      "title": "Assistant Professor and Assistant/Associate Program Director, Master of Science in Human Genetics and Genetic Counseling",
+      "url": "https://theclaremontcolleges.wd1.myworkdayjobs.com/en-US/KGI_Careers/job/Building-535/Assistant-Professor-and-Assistant-Associate-Program-Director--Master-of-Science-in-Human-Genetics-and-Genetic-Counseling_REQ-8606",
+      "site_id": "KGI_Careers",
+      "site": "Keck Graduate Institute",
+      "location": "Building: 535",
+      "time_type": "Full time",
+      "posted_on": "Posted Today",
+      "first_seen": "2026-12-09T15:20:45-08:00"
+    }
+  ]
 }
