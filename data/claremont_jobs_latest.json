@@ -1,6 +1,6 @@
 {
-  "scraped_at": "2026-12-08T02:44:50-08:00",
-  "total": 123,
+  "scraped_at": "2026-12-08T17:46:24-08:00",
+  "total": 122,
   "jobs": [
     {
       "title": "Head of Cataloging and Metadata",
@@ -39,15 +39,6 @@
       "location": "Claremont",
       "time_type": "Full time",
       "posted_on": "Posted 22 Days Ago"
-    },
-    {
-      "title": "Temporary User Services Assistant",
-      "url": "https://theclaremontcolleges.wd1.myworkdayjobs.com/en-US/TCCS_Careers/job/Claremont/Temporary-User-Services-Assistant_REQ-8562",
-      "site_id": "TCCS_Careers",
-      "site": "The Claremont Colleges Services",
-      "location": "Claremont",
-      "time_type": "Full time",
-      "posted_on": "Posted 25 Days Ago"
     },
     {
       "title": "Campus Safety Officer",
@@ -374,6 +365,16 @@
       "posted_on": "Posted 30+ Days Ago"
     },
     {
+      "title": "Temporary Events Coordinator",
+      "url": "https://theclaremontcolleges.wd1.myworkdayjobs.com/en-US/SCR_Career_Staff/job/Scripps-College---Claremont-CA/Temporary-Events-Coordinator_REQ-8527",
+      "site_id": "SCR_Career_Staff",
+      "site": "Scripps College",
+      "location": "Scripps College - Claremont, CA",
+      "time_type": "Full time",
+      "posted_on": "Posted Today",
+      "first_seen": "2026-11-24T16:33:28-08:00"
+    },
+    {
       "title": "Dance Accompanist",
       "url": "https://theclaremontcolleges.wd1.myworkdayjobs.com/en-US/SCR_Career_Staff/job/Vita-Nova-Hall/Dance-Accompanist_REQ-8604",
       "site_id": "SCR_Career_Staff",
@@ -392,16 +393,6 @@
       "time_type": "Part time",
       "posted_on": "Posted 4 Days Ago",
       "first_seen": "2026-12-01T07:45:36-08:00"
-    },
-    {
-      "title": "Temporary Events Coordinator",
-      "url": "https://theclaremontcolleges.wd1.myworkdayjobs.com/en-US/SCR_Career_Staff/job/Scripps-College---Claremont-CA/Temporary-Events-Coordinator_REQ-8527",
-      "site_id": "SCR_Career_Staff",
-      "site": "Scripps College",
-      "location": "Scripps College - Claremont, CA",
-      "time_type": "Full time",
-      "posted_on": "Posted 4 Days Ago",
-      "first_seen": "2026-11-24T16:33:28-08:00"
     },
     {
       "title": "Volunteer Experience Manager",
