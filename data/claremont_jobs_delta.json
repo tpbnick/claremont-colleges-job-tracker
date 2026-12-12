@@ -1,28 +1,7 @@
 {
-  "previous_scraped_at": "2026-12-11T00:00:19-08:00",
-  "current_scraped_at": "2026-12-11T17:27:02-08:00",
-  "new_count": 2,
-  "removed_count": 3,
-  "new_jobs": [
-    {
-      "title": "Temporary Finance Coordinator",
-      "url": "https://theclaremontcolleges.wd1.myworkdayjobs.com/en-US/POM_Careers/job/Claremont/Temporary-Finance-Coordinator_REQ-8611",
-      "site_id": "POM_Careers",
-      "site": "Pomona College",
-      "location": "Claremont",
-      "time_type": "Part time",
-      "posted_on": "Posted Today",
-      "first_seen": "2026-12-11T17:27:02-08:00"
-    },
-    {
-      "title": "Assistant Director of Annual Giving, Annual Fund Officer",
-      "url": "https://theclaremontcolleges.wd1.myworkdayjobs.com/en-US/CMC_Staff/job/Claremont/Assistant-Director-of-Annual-Giving--Annual-Fund-Officer_REQ-8609",
-      "site_id": "CMC_Staff",
-      "site": "Claremont McKenna College",
-      "location": "Claremont",
-      "time_type": "Full time",
-      "posted_on": "Posted Today",
-      "first_seen": "2026-12-11T17:27:02-08:00"
-    }
-  ]
+  "previous_scraped_at": "2026-12-11T17:27:02-08:00",
+  "current_scraped_at": "2026-12-12T15:57:00-08:00",
+  "new_count": 0,
+  "removed_count": 0,
+  "new_jobs": []
 }
