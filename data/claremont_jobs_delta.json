@@ -1,38 +1,28 @@
 {
-  "previous_scraped_at": "2026-12-10T06:12:47-08:00",
-  "current_scraped_at": "2026-12-11T00:00:19-08:00",
-  "new_count": 3,
-  "removed_count": 1,
+  "previous_scraped_at": "2026-12-11T00:00:19-08:00",
+  "current_scraped_at": "2026-12-11T17:27:02-08:00",
+  "new_count": 2,
+  "removed_count": 3,
   "new_jobs": [
     {
-      "title": "Building Attendant",
-      "url": "https://theclaremontcolleges.wd1.myworkdayjobs.com/en-US/HMC_Careers/job/Claremont/Building-Attendant_REQ-8603",
-      "site_id": "HMC_Careers",
-      "site": "Harvey Mudd College",
+      "title": "Temporary Finance Coordinator",
+      "url": "https://theclaremontcolleges.wd1.myworkdayjobs.com/en-US/POM_Careers/job/Claremont/Temporary-Finance-Coordinator_REQ-8611",
+      "site_id": "POM_Careers",
+      "site": "Pomona College",
+      "location": "Claremont",
+      "time_type": "Part time",
+      "posted_on": "Posted Today",
+      "first_seen": "2026-12-11T17:27:02-08:00"
+    },
+    {
+      "title": "Assistant Director of Annual Giving, Annual Fund Officer",
+      "url": "https://theclaremontcolleges.wd1.myworkdayjobs.com/en-US/CMC_Staff/job/Claremont/Assistant-Director-of-Annual-Giving--Annual-Fund-Officer_REQ-8609",
+      "site_id": "CMC_Staff",
+      "site": "Claremont McKenna College",
       "location": "Claremont",
       "time_type": "Full time",
-      "posted_on": "Posted Yesterday",
-      "first_seen": "2026-12-11T00:00:19-08:00"
-    },
-    {
-      "title": "Building Attendant",
-      "url": "https://theclaremontcolleges.wd1.myworkdayjobs.com/en-US/HMC_Careers/job/Platt-Campus-Center/Building-Attendant_REQ-8601",
-      "site_id": "HMC_Careers",
-      "site": "Harvey Mudd College",
-      "location": "Platt Campus Center",
-      "time_type": "Full time",
-      "posted_on": "Posted Yesterday",
-      "first_seen": "2026-12-11T00:00:19-08:00"
-    },
-    {
-      "title": "Building Attendant I",
-      "url": "https://theclaremontcolleges.wd1.myworkdayjobs.com/en-US/PIT_Staff/job/McConnell-Center/Building-Attendant-I_REQ-8595-1",
-      "site_id": "PIT_Staff",
-      "site": "Pitzer College",
-      "location": "McConnell Center",
-      "time_type": "Full time",
-      "posted_on": "Posted Yesterday",
-      "first_seen": "2026-12-11T00:00:19-08:00"
+      "posted_on": "Posted Today",
+      "first_seen": "2026-12-11T17:27:02-08:00"
     }
   ]
 }

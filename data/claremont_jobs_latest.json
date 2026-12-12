@@ -1,6 +1,6 @@
 {
-  "scraped_at": "2026-12-11T00:00:19-08:00",
-  "total": 125,
+  "scraped_at": "2026-12-11T17:27:02-08:00",
+  "total": 124,
   "jobs": [
     {
       "title": "Head of Cataloging and Metadata",
@@ -9,7 +9,7 @@
       "site": "The Claremont Colleges Services",
       "location": "Claremont",
       "time_type": "Full time",
-      "posted_on": "Posted 9 Days Ago",
+      "posted_on": "Posted 10 Days Ago",
       "first_seen": "2026-12-02T05:46:39-08:00"
     },
     {
@@ -19,17 +19,8 @@
       "site": "The Claremont Colleges Services",
       "location": "Claremont",
       "time_type": "Full time",
-      "posted_on": "Posted 15 Days Ago",
+      "posted_on": "Posted 16 Days Ago",
       "first_seen": "2026-11-25T23:58:43-08:00"
-    },
-    {
-      "title": "Locksmith",
-      "url": "https://theclaremontcolleges.wd1.myworkdayjobs.com/en-US/TCCS_Careers/job/Claremont/Locksmith_REQ-8560",
-      "site_id": "TCCS_Careers",
-      "site": "The Claremont Colleges Services",
-      "location": "Claremont",
-      "time_type": "Full time",
-      "posted_on": "Posted 21 Days Ago"
     },
     {
       "title": "Psychiatric Mental Health Nurse Practitioner",
@@ -38,7 +29,7 @@
       "site": "The Claremont Colleges Services",
       "location": "Claremont",
       "time_type": "Full time",
-      "posted_on": "Posted 24 Days Ago"
+      "posted_on": "Posted 25 Days Ago"
     },
     {
       "title": "Campus Safety Officer",
@@ -95,13 +86,23 @@
       "posted_on": "Posted 30+ Days Ago"
     },
     {
+      "title": "Temporary Finance Coordinator",
+      "url": "https://theclaremontcolleges.wd1.myworkdayjobs.com/en-US/POM_Careers/job/Claremont/Temporary-Finance-Coordinator_REQ-8611",
+      "site_id": "POM_Careers",
+      "site": "Pomona College",
+      "location": "Claremont",
+      "time_type": "Part time",
+      "posted_on": "Posted Today",
+      "first_seen": "2026-12-11T17:27:02-08:00"
+    },
+    {
       "title": "Director of Development, Arts",
       "url": "https://theclaremontcolleges.wd1.myworkdayjobs.com/en-US/POM_Careers/job/Claremont/Director-of-Development--Arts_REQ-8607",
       "site_id": "POM_Careers",
       "site": "Pomona College",
       "location": "Claremont",
       "time_type": "Full time",
-      "posted_on": "Posted Yesterday",
+      "posted_on": "Posted 2 Days Ago",
       "first_seen": "2026-12-09T15:20:45-08:00"
     },
     {
@@ -111,7 +112,7 @@
       "site": "Pomona College",
       "location": "Frank Dining Hall - LC00014",
       "time_type": "Full time",
-      "posted_on": "Posted 6 Days Ago"
+      "posted_on": "Posted 7 Days Ago"
     },
     {
       "title": "Technician 3",
@@ -120,28 +121,8 @@
       "site": "Pomona College",
       "location": "Claremont",
       "time_type": "Part time",
-      "posted_on": "Posted 7 Days Ago",
+      "posted_on": "Posted 8 Days Ago",
       "first_seen": "2026-12-04T05:22:33-08:00"
-    },
-    {
-      "title": "Technician 2",
-      "url": "https://theclaremontcolleges.wd1.myworkdayjobs.com/en-US/POM_Careers/job/Claremont/Technician-2_REQ-8597",
-      "site_id": "POM_Careers",
-      "site": "Pomona College",
-      "location": "Claremont",
-      "time_type": "Part time",
-      "posted_on": "Posted 7 Days Ago",
-      "first_seen": "2026-12-04T05:22:33-08:00"
-    },
-    {
-      "title": "Technician 1",
-      "url": "https://theclaremontcolleges.wd1.myworkdayjobs.com/en-US/POM_Careers/job/Claremont/Technician-I_REQ-8594",
-      "site_id": "POM_Careers",
-      "site": "Pomona College",
-      "location": "Claremont",
-      "time_type": "Part time",
-      "posted_on": "Posted 7 Days Ago",
-      "first_seen": "2026-12-02T05:46:39-08:00"
     },
     {
       "title": "Assistant Vice President, Advancement Services",
@@ -150,7 +131,7 @@
       "site": "Pomona College",
       "location": "Claremont",
       "time_type": "Full time",
-      "posted_on": "Posted 8 Days Ago",
+      "posted_on": "Posted 9 Days Ago",
       "first_seen": "2026-12-04T05:22:33-08:00"
     },
     {
@@ -160,7 +141,7 @@
       "site": "Pomona College",
       "location": "Claremont",
       "time_type": "Full time",
-      "posted_on": "Posted 8 Days Ago",
+      "posted_on": "Posted 9 Days Ago",
       "first_seen": "2026-12-04T05:22:33-08:00"
     },
     {
@@ -170,7 +151,7 @@
       "site": "Pomona College",
       "location": "Claremont",
       "time_type": "Full time",
-      "posted_on": "Posted 15 Days Ago",
+      "posted_on": "Posted 16 Days Ago",
       "first_seen": "2026-11-25T23:58:43-08:00"
     },
     {
@@ -180,7 +161,7 @@
       "site": "Pomona College",
       "location": "Claremont",
       "time_type": "Full time",
-      "posted_on": "Posted 17 Days Ago",
+      "posted_on": "Posted 18 Days Ago",
       "first_seen": "2026-11-24T01:39:07-08:00"
     },
     {
@@ -190,7 +171,7 @@
       "site": "Pomona College",
       "location": "Claremont",
       "time_type": "Full time",
-      "posted_on": "Posted 20 Days Ago"
+      "posted_on": "Posted 21 Days Ago"
     },
     {
       "title": "Digital Gift Officer",
@@ -316,7 +297,7 @@
       "site": "Claremont Graduate University",
       "location": "Harper Hall - LC20601",
       "time_type": "Full time",
-      "posted_on": "Posted 17 Days Ago",
+      "posted_on": "Posted 18 Days Ago",
       "first_seen": "2026-11-23T11:18:42-08:00"
     },
     {
@@ -486,6 +467,16 @@
       "location": "Scripps College - Claremont, CA",
       "time_type": "Full time",
       "posted_on": "Posted 30+ Days Ago"
+    },
+    {
+      "title": "Assistant Director of Annual Giving, Annual Fund Officer",
+      "url": "https://theclaremontcolleges.wd1.myworkdayjobs.com/en-US/CMC_Staff/job/Claremont/Assistant-Director-of-Annual-Giving--Annual-Fund-Officer_REQ-8609",
+      "site_id": "CMC_Staff",
+      "site": "Claremont McKenna College",
+      "location": "Claremont",
+      "time_type": "Full time",
+      "posted_on": "Posted Today",
+      "first_seen": "2026-12-11T17:27:02-08:00"
     },
     {
       "title": "Associate Director, Financial Planning and Analysis",
