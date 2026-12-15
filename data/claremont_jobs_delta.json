@@ -1,7 +1,18 @@
 {
-  "previous_scraped_at": "2026-12-13T05:09:30-08:00",
-  "current_scraped_at": "2026-12-13T22:18:55-08:00",
-  "new_count": 0,
-  "removed_count": 0,
-  "new_jobs": []
+  "previous_scraped_at": "2026-12-13T22:18:55-08:00",
+  "current_scraped_at": "2026-12-14T20:55:03-08:00",
+  "new_count": 1,
+  "removed_count": 2,
+  "new_jobs": [
+    {
+      "title": "Stock Worker",
+      "url": "https://theclaremontcolleges.wd1.myworkdayjobs.com/en-US/POM_Careers/job/Claremont/Stock-Worker_REQ-8602-1",
+      "site_id": "POM_Careers",
+      "site": "Pomona College",
+      "location": "Claremont",
+      "time_type": "Full time",
+      "posted_on": "Posted Today",
+      "first_seen": "2026-12-14T20:55:03-08:00"
+    }
+  ]
 }
