@@ -1,18 +1,7 @@
 {
-  "previous_scraped_at": "2026-12-14T20:55:03-08:00",
-  "current_scraped_at": "2026-12-15T19:38:49-08:00",
-  "new_count": 1,
-  "removed_count": 3,
-  "new_jobs": [
-    {
-      "title": "Temporary DSI Project Manager & Business Analst",
-      "url": "https://theclaremontcolleges.wd1.myworkdayjobs.com/en-US/PIT_Staff/job/McConnell-Center/Temporary-DSI-Project-Manager---Business-Analst_REQ-8613-1",
-      "site_id": "PIT_Staff",
-      "site": "Pitzer College",
-      "location": "McConnell Center",
-      "time_type": "Full time",
-      "posted_on": "Posted Today",
-      "first_seen": "2026-12-15T19:38:49-08:00"
-    }
-  ]
+  "previous_scraped_at": "2026-12-15T19:38:49-08:00",
+  "current_scraped_at": "2026-12-16T10:49:49-08:00",
+  "new_count": 0,
+  "removed_count": 2,
+  "new_jobs": []
 }
