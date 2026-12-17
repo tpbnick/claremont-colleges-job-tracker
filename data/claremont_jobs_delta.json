@@ -1,7 +1,18 @@
 {
-  "previous_scraped_at": "2026-12-16T10:49:49-08:00",
-  "current_scraped_at": "2026-12-16T21:34:54-08:00",
-  "new_count": 0,
-  "removed_count": 4,
-  "new_jobs": []
+  "previous_scraped_at": "2026-12-16T21:34:54-08:00",
+  "current_scraped_at": "2026-12-17T07:00:41-08:00",
+  "new_count": 1,
+  "removed_count": 2,
+  "new_jobs": [
+    {
+      "title": "Expense, Procurement & Financial Operations Analyst",
+      "url": "https://theclaremontcolleges.wd1.myworkdayjobs.com/en-US/POM_Careers/job/Claremont/Expense--Procurement---Financial-Operations-Analyst_REQ-8614",
+      "site_id": "POM_Careers",
+      "site": "Pomona College",
+      "location": "Claremont",
+      "time_type": "Full time",
+      "posted_on": "Posted Today",
+      "first_seen": "2026-12-17T07:00:41-08:00"
+    }
+  ]
 }
