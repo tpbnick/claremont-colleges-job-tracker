@@ -1,6 +1,6 @@
 {
-  "scraped_at": "2026-12-16T10:49:49-08:00",
-  "total": 119,
+  "scraped_at": "2026-12-16T21:34:54-08:00",
+  "total": 115,
   "jobs": [
     {
       "title": "Head of Cataloging and Metadata",
@@ -30,15 +30,6 @@
       "location": "Claremont",
       "time_type": "Full time",
       "posted_on": "Posted 30 Days Ago"
-    },
-    {
-      "title": "Campus Safety Officer",
-      "url": "https://theclaremontcolleges.wd1.myworkdayjobs.com/en-US/TCCS_Careers/job/Claremont/Campus-Safety-Officer_REQ-8513",
-      "site_id": "TCCS_Careers",
-      "site": "The Claremont Colleges Services",
-      "location": "Claremont",
-      "time_type": "Full time",
-      "posted_on": "Posted 30+ Days Ago"
     },
     {
       "title": "Part Time East Asian Languages Project Cataloger",
@@ -114,16 +105,6 @@
       "location": "Frank Dining Hall - LC00014",
       "time_type": "Full time",
       "posted_on": "Posted 12 Days Ago"
-    },
-    {
-      "title": "Technician 3",
-      "url": "https://theclaremontcolleges.wd1.myworkdayjobs.com/en-US/POM_Careers/job/Claremont/Technician-3_REQ-8598-1",
-      "site_id": "POM_Careers",
-      "site": "Pomona College",
-      "location": "Claremont",
-      "time_type": "Part time",
-      "posted_on": "Posted 13 Days Ago",
-      "first_seen": "2026-12-04T05:22:33-08:00"
     },
     {
       "title": "Assistant Vice President, Advancement Services",
@@ -217,15 +198,6 @@
       "site": "Pomona College",
       "location": "Claremont",
       "time_type": "Part time",
-      "posted_on": "Posted 30+ Days Ago"
-    },
-    {
-      "title": "Expense Procurement Specialist",
-      "url": "https://theclaremontcolleges.wd1.myworkdayjobs.com/en-US/POM_Careers/job/Claremont/Expense-Procurement-Specialist_REQ-8517",
-      "site_id": "POM_Careers",
-      "site": "Pomona College",
-      "location": "Claremont",
-      "time_type": "Full time",
       "posted_on": "Posted 30+ Days Ago"
     },
     {
@@ -581,15 +553,6 @@
       "site_id": "HMC_Careers",
       "site": "Harvey Mudd College",
       "location": "Claremont",
-      "time_type": "Full time",
-      "posted_on": "Posted 30+ Days Ago"
-    },
-    {
-      "title": "Engineering Program Coordinator",
-      "url": "https://theclaremontcolleges.wd1.myworkdayjobs.com/en-US/HMC_Careers/job/Parsons-Hall/Engineering-Program-Coordinator_REQ-8480-1",
-      "site_id": "HMC_Careers",
-      "site": "Harvey Mudd College",
-      "location": "Parsons Hall",
       "time_type": "Full time",
       "posted_on": "Posted 30+ Days Ago"
     },
