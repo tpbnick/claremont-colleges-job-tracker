@@ -1,7 +1,28 @@
 {
-  "previous_scraped_at": "2026-12-17T12:28:13-08:00",
-  "current_scraped_at": "2026-12-17T20:58:54-08:00",
-  "new_count": 0,
-  "removed_count": 0,
-  "new_jobs": []
+  "previous_scraped_at": "2026-12-17T20:58:54-08:00",
+  "current_scraped_at": "2026-12-18T06:52:33-08:00",
+  "new_count": 2,
+  "removed_count": 1,
+  "new_jobs": [
+    {
+      "title": "Line Cook",
+      "url": "https://theclaremontcolleges.wd1.myworkdayjobs.com/en-US/SCR_Career_Staff/job/Scripps-College---Claremont-CA/Line-Cook-I_REQ-8203-1",
+      "site_id": "SCR_Career_Staff",
+      "site": "Scripps College",
+      "location": "Scripps College - Claremont, CA",
+      "time_type": "Full time",
+      "posted_on": "Posted Today",
+      "first_seen": "2026-12-18T06:52:33-08:00"
+    },
+    {
+      "title": "Line Cook",
+      "url": "https://theclaremontcolleges.wd1.myworkdayjobs.com/en-US/SCR_Career_Staff/job/Scripps-College---Claremont-CA/Line-Cook_REQ-8440",
+      "site_id": "SCR_Career_Staff",
+      "site": "Scripps College",
+      "location": "Scripps College - Claremont, CA",
+      "time_type": "Full time",
+      "posted_on": "Posted Today",
+      "first_seen": "2026-12-18T06:52:33-08:00"
+    }
+  ]
 }
