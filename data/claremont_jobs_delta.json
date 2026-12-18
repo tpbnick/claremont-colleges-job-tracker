@@ -1,18 +1,7 @@
 {
-  "previous_scraped_at": "2026-12-17T07:00:41-08:00",
-  "current_scraped_at": "2026-12-17T12:28:13-08:00",
-  "new_count": 1,
-  "removed_count": 1,
-  "new_jobs": [
-    {
-      "title": "Assistant Athletic Performance Coach",
-      "url": "https://theclaremontcolleges.wd1.myworkdayjobs.com/en-US/POM_Careers/job/Claremont/Assistant-Athletic-Performance-Coach_REQ-8618",
-      "site_id": "POM_Careers",
-      "site": "Pomona College",
-      "location": "Claremont",
-      "time_type": "Part time",
-      "posted_on": "Posted Today",
-      "first_seen": "2026-12-17T12:28:13-08:00"
-    }
-  ]
+  "previous_scraped_at": "2026-12-17T12:28:13-08:00",
+  "current_scraped_at": "2026-12-17T20:58:54-08:00",
+  "new_count": 0,
+  "removed_count": 0,
+  "new_jobs": []
 }
