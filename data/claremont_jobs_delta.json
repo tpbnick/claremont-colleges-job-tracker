@@ -1,28 +1,7 @@
 {
-  "previous_scraped_at": "2026-12-18T06:52:33-08:00",
-  "current_scraped_at": "2026-12-18T12:27:33-08:00",
-  "new_count": 2,
-  "removed_count": 1,
-  "new_jobs": [
-    {
-      "title": "Assistant Director, Experiential Learning Programs",
-      "url": "https://theclaremontcolleges.wd1.myworkdayjobs.com/en-US/POM_Careers/job/Claremont/Assistant-Director--Experiential-Learning-Programs_REQ-8619",
-      "site_id": "POM_Careers",
-      "site": "Pomona College",
-      "location": "Claremont",
-      "time_type": "Full time",
-      "posted_on": "Posted Today",
-      "first_seen": "2026-12-18T12:27:33-08:00"
-    },
-    {
-      "title": "Groundskeeper/Athletic Field Tech",
-      "url": "https://theclaremontcolleges.wd1.myworkdayjobs.com/en-US/POM_Careers/job/Claremont/Groundskeeper-Athletic-Field-Tech_REQ-8616",
-      "site_id": "POM_Careers",
-      "site": "Pomona College",
-      "location": "Claremont",
-      "time_type": "Full time",
-      "posted_on": "Posted Today",
-      "first_seen": "2026-12-18T12:27:33-08:00"
-    }
-  ]
+  "previous_scraped_at": "2026-12-18T12:27:33-08:00",
+  "current_scraped_at": "2026-12-18T20:52:44-08:00",
+  "new_count": 0,
+  "removed_count": 2,
+  "new_jobs": []
 }
