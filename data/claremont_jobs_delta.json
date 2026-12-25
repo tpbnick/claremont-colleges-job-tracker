@@ -1,7 +1,98 @@
 {
-  "previous_scraped_at": "2026-12-24T13:13:59-08:00",
-  "current_scraped_at": "2026-12-24T21:39:36-08:00",
-  "new_count": 0,
+  "previous_scraped_at": "2026-12-24T21:39:36-08:00",
+  "current_scraped_at": "2026-12-25T07:37:57-08:00",
+  "new_count": 9,
   "removed_count": 0,
-  "new_jobs": []
+  "new_jobs": [
+    {
+      "title": "Assistant Director of Alumnae Engagement",
+      "url": "https://theclaremontcolleges.wd1.myworkdayjobs.com/en-US/SCR_Career_Staff/job/Scripps-College---Claremont-CA/Assistant-Director-of-Alumnae-Engagement_REQ-8579",
+      "site_id": "SCR_Career_Staff",
+      "site": "Scripps College",
+      "location": "Scripps College - Claremont, CA",
+      "time_type": "Full time",
+      "posted_on": "Posted Today",
+      "first_seen": "2026-12-25T07:37:57-08:00"
+    },
+    {
+      "title": "Floor Technician/Building Attendant I",
+      "url": "https://theclaremontcolleges.wd1.myworkdayjobs.com/en-US/SCR_Career_Staff/job/Scripps-College---Claremont-CA/Building-Attendant-I_REQ-8150",
+      "site_id": "SCR_Career_Staff",
+      "site": "Scripps College",
+      "location": "Scripps College - Claremont, CA",
+      "time_type": "Full time",
+      "posted_on": "Posted Today",
+      "first_seen": "2026-12-25T07:37:57-08:00"
+    },
+    {
+      "title": "Director-Gift Planning",
+      "url": "https://theclaremontcolleges.wd1.myworkdayjobs.com/en-US/SCR_Career_Staff/job/Scripps-College---Claremont-CA/Director-Gift-Planning_REQ-8189",
+      "site_id": "SCR_Career_Staff",
+      "site": "Scripps College",
+      "location": "Scripps College - Claremont, CA",
+      "time_type": "Full time",
+      "posted_on": "Posted Today",
+      "first_seen": "2026-12-25T07:37:57-08:00"
+    },
+    {
+      "title": "Line Cook",
+      "url": "https://theclaremontcolleges.wd1.myworkdayjobs.com/en-US/SCR_Career_Staff/job/Scripps-College---Claremont-CA/Line-Cook-I_REQ-8203-1",
+      "site_id": "SCR_Career_Staff",
+      "site": "Scripps College",
+      "location": "Scripps College - Claremont, CA",
+      "time_type": "Full time",
+      "posted_on": "Posted Today",
+      "first_seen": "2026-12-25T07:37:57-08:00"
+    },
+    {
+      "title": "Line Cook",
+      "url": "https://theclaremontcolleges.wd1.myworkdayjobs.com/en-US/SCR_Career_Staff/job/Scripps-College---Claremont-CA/Line-Cook_REQ-8440",
+      "site_id": "SCR_Career_Staff",
+      "site": "Scripps College",
+      "location": "Scripps College - Claremont, CA",
+      "time_type": "Full time",
+      "posted_on": "Posted Today",
+      "first_seen": "2026-12-25T07:37:57-08:00"
+    },
+    {
+      "title": "Major Gifts Officer",
+      "url": "https://theclaremontcolleges.wd1.myworkdayjobs.com/en-US/SCR_Career_Staff/job/Scripps-College---Claremont-CA/Major-Gifts-Officer_REQ-8062",
+      "site_id": "SCR_Career_Staff",
+      "site": "Scripps College",
+      "location": "Scripps College - Claremont, CA",
+      "time_type": "Full time",
+      "posted_on": "Posted Today",
+      "first_seen": "2026-12-25T07:37:57-08:00"
+    },
+    {
+      "title": "Student Accounts Assistant",
+      "url": "https://theclaremontcolleges.wd1.myworkdayjobs.com/en-US/SCR_Career_Staff/job/Scripps-College---Claremont-CA/Student-Accounts-Assistant_REQ-8585",
+      "site_id": "SCR_Career_Staff",
+      "site": "Scripps College",
+      "location": "Scripps College - Claremont, CA",
+      "time_type": "Full time",
+      "posted_on": "Posted Today",
+      "first_seen": "2026-12-25T07:37:57-08:00"
+    },
+    {
+      "title": "Temporary Events Coordinator",
+      "url": "https://theclaremontcolleges.wd1.myworkdayjobs.com/en-US/SCR_Career_Staff/job/Scripps-College---Claremont-CA/Temporary-Events-Coordinator_REQ-8527",
+      "site_id": "SCR_Career_Staff",
+      "site": "Scripps College",
+      "location": "Scripps College - Claremont, CA",
+      "time_type": "Full time",
+      "posted_on": "Posted Today",
+      "first_seen": "2026-12-25T07:37:57-08:00"
+    },
+    {
+      "title": "Volunteer Experience Manager",
+      "url": "https://theclaremontcolleges.wd1.myworkdayjobs.com/en-US/SCR_Career_Staff/job/Scripps-College---Claremont-CA/Volunteer-Experience-Manager_REQ-8578",
+      "site_id": "SCR_Career_Staff",
+      "site": "Scripps College",
+      "location": "Scripps College - Claremont, CA",
+      "time_type": "Full time",
+      "posted_on": "Posted Today",
+      "first_seen": "2026-12-25T07:37:57-08:00"
+    }
+  ]
 }
