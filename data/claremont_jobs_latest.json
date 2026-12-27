@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-26T12:01:01-08:00",
+  "scraped_at": "2026-12-26T21:25:39-08:00",
   "total": 114,
   "jobs": [
     {
@@ -113,8 +113,8 @@
       "site_id": "POM_Careers",
       "site": "Pomona College",
       "location": "Claremont",
-      "time_type": "Full time",
-      "posted_on": "Posted 12 Days Ago",
+      "time_type": "",
+      "posted_on": "",
       "first_seen": "2026-12-14T20:55:03-08:00"
     },
     {
@@ -133,8 +133,8 @@
       "site_id": "POM_Careers",
       "site": "Pomona College",
       "location": "Frank Dining Hall - LC00014",
-      "time_type": "Full time",
-      "posted_on": "Posted 22 Days Ago"
+      "time_type": "",
+      "posted_on": ""
     },
     {
       "title": "Assistant Vice President, Advancement Services",
@@ -142,8 +142,8 @@
       "site_id": "POM_Careers",
       "site": "Pomona College",
       "location": "Claremont",
-      "time_type": "Full time",
-      "posted_on": "Posted 24 Days Ago",
+      "time_type": "",
+      "posted_on": "",
       "first_seen": "2026-12-04T05:22:33-08:00"
     },
     {
@@ -236,8 +236,8 @@
       "site_id": "POM_Careers",
       "site": "Pomona College",
       "location": "Claremont",
-      "time_type": "",
-      "posted_on": ""
+      "time_type": "Part time",
+      "posted_on": "Posted 30+ Days Ago"
     },
     {
       "title": "Assistant Coach, Men\u2019s and Women\u2019s Track & Field - Throws",
@@ -245,8 +245,8 @@
       "site_id": "POM_Careers",
       "site": "Pomona College",
       "location": "Claremont",
-      "time_type": "",
-      "posted_on": ""
+      "time_type": "Part time",
+      "posted_on": "Posted 30+ Days Ago"
     },
     {
       "title": "Interim Director, Pomona Plan",
@@ -474,7 +474,7 @@
       "site_id": "CMC_Staff",
       "site": "Claremont McKenna College",
       "location": "Claremont",
-      "time_type": "Full time",
+      "time_type": "",
       "posted_on": "Posted 30+ Days Ago"
     },
     {
@@ -501,7 +501,7 @@
       "site_id": "CMC_Staff",
       "site": "Claremont McKenna College",
       "location": "Claremont",
-      "time_type": "Part time",
+      "time_type": "",
       "posted_on": "Posted 30+ Days Ago"
     },
     {
@@ -520,7 +520,7 @@
       "site_id": "HMC_Careers",
       "site": "Harvey Mudd College",
       "location": "Platt Campus Center",
-      "time_type": "Full time",
+      "time_type": "",
       "posted_on": "Posted 16 Days Ago",
       "first_seen": "2026-12-11T00:00:19-08:00"
     },
@@ -560,7 +560,7 @@
       "site_id": "HMC_Careers",
       "site": "Harvey Mudd College",
       "location": "Hoch-Shanahan Dining Commons",
-      "time_type": "Full time",
+      "time_type": "",
       "posted_on": "Posted 25 Days Ago",
       "first_seen": "2026-12-02T05:46:39-08:00"
     },
@@ -588,7 +588,7 @@
       "site_id": "HMC_Careers",
       "site": "Harvey Mudd College",
       "location": "Platt Campus Center",
-      "time_type": "Part time",
+      "time_type": "",
       "posted_on": "Posted 30+ Days Ago"
     },
     {
@@ -597,7 +597,7 @@
       "site_id": "HMC_Careers",
       "site": "Harvey Mudd College",
       "location": "Shanahan Center",
-      "time_type": "Part time",
+      "time_type": "",
       "posted_on": "Posted 30+ Days Ago"
     },
     {
@@ -615,7 +615,7 @@
       "site_id": "HMC_Careers",
       "site": "Harvey Mudd College",
       "location": "Kingston Hall",
-      "time_type": "Full time",
+      "time_type": "",
       "posted_on": "Posted 30+ Days Ago"
     },
     {
